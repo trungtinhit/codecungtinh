@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_bottom_phieu_muon"
+        android:icon="@drawable/ic_phieumuon"
+        android:title="Phiếu Mượn" />
+    <item
+        android:id="@+id/nav_bottom_sach"
+        android:icon="@drawable/ic_sach"
+        android:title="Sách" />
+    <item
+        android:id="@+id/nav_bottom_loai_sach"
+        android:icon="@drawable/ic_loaisach"
+        android:title="Loại Sách" />
+    <item
+        android:id="@+id/nav_bottom_thanh_vien"
+        android:icon="@drawable/ic_thanhvien"
+        android:title="Thành Viên" />
+</menu>
